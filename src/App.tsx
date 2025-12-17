@@ -1,9 +1,8 @@
+// import { ComponentExample } from "@/components/component-example";
+import TabsContainer from '@/components/Tabs'
+
 export function App() {
-  return (
-    <div className="flex items-center justify-center min-h-screen">
-      <div className="font-medium">Hello World</div>
-    </div>
-  )
+return <TabsContainer />;
 }
 
-export default App
+export default App;
